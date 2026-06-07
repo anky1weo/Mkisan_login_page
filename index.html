@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MKisan - Smart Farming Ecosystem | Login</title>
+    <meta name="description" content="MKisan - India's premier smart farming ecosystem. Login to access agricultural services, marketplace, and digital farming tools.">
+    <link rel="icon" type="image/png" href="mkisan-logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Language Switch -->
+    <div class="lang-switch" id="langSwitch">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <span class="lang-divider">|</span>
+        <button class="lang-btn" data-lang="hi">हिंदी</button>
+    </div>
+
+    <div class="login-container">
+        <!-- LEFT PANEL - Web only -->
+        <div class="left-panel">
+            <div class="left-panel-overlay"></div>
+            <div class="left-content">
+                <div class="brand-badge">
+                    <i class="fas fa-seedling"></i>
+                    <span>Smart Agriculture</span>
+                </div>
+                <h1 class="left-title">Empowering<br><span class="highlight-text">Indian Agriculture</span></h1>
+                <p class="left-subtitle">Connecting farmers, consumers, and partners through technology for a sustainable farming future.</p>
+                
+                <div class="feature-pills">
+                    <div class="pill">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Market Prices</span>
+                    </div>
+                    <div class="pill">
+                        <i class="fas fa-cloud-sun"></i>
+                        <span>Weather Alerts</span>
+                    </div>
+                    <div class="pill">
+                        <i class="fas fa-truck"></i>
+                        <span>Direct Delivery</span>
+                    </div>
+                    <div class="pill">
+                        <i class="fas fa-hand-holding-usd"></i>
+                        <span>Fair Pricing</span>
+                    </div>
+                </div>
+
+                <div class="stats-row">
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="50000">0</div>
+                        <div class="stat-label">Active Farmers</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="200">0</div>
+                        <div class="stat-label">Districts</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="15">0</div>
+                        <div class="stat-label">States</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Floating decorative elements -->
+            <div class="floating-element fe-1"><i class="fas fa-leaf"></i></div>
+            <div class="floating-element fe-2"><i class="fas fa-tractor"></i></div>
+            <div class="floating-element fe-3"><i class="fas fa-sun"></i></div>
+            <div class="floating-element fe-4"><i class="fas fa-wheat-awn"></i></div>
+        </div>
+
+        <!-- RIGHT PANEL / MOBILE VIEW -->
+        <div class="right-panel">
+            <!-- Mobile Green Header -->
+            <div class="mobile-header">
+                <div class="header-wave">
+                    <svg viewBox="0 0 1440 320" preserveAspectRatio="none">
+                        <path fill="rgba(255,255,255,0.1)" d="M0,160L48,176C96,192,192,224,288,213.3C384,203,480,149,576,138.7C672,128,768,160,864,181.3C960,203,1056,213,1152,197.3C1248,181,1344,139,1392,117.3L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Login Card -->
+            <div class="login-card" id="loginCard">
+                <!-- Logo Section -->
+                <div class="logo-section">
+                    <div class="logo-container">
+                        <img src="mkisan-logo.png" alt="MKisan Logo" class="logo-image" id="logoImage">
+                    </div>
+                    <p class="tagline" id="tagline">Smart Farming Ecosystem</p>
+                </div>
+
+                <!-- Welcome Section -->
+                <div class="welcome-section">
+                    <h2 class="welcome-title" id="welcomeTitle">Welcome Back</h2>
+                    <p class="welcome-subtitle" id="welcomeSubtitle">Login to continue using MKisan</p>
+                </div>
+
+                <!-- Role Selection -->
+                <div class="role-section">
+                    <p class="section-label" id="roleLabel">Login As</p>
+                    <div class="role-grid" id="roleGrid">
+                        <div class="role-card active" data-role="farmer" id="role-farmer">
+                            <div class="role-icon-wrapper">
+                                <span class="role-emoji">👨‍🌾</span>
+                            </div>
+                            <span class="role-name" data-en="Farmer" data-hi="किसान">Farmer</span>
+                            <div class="role-check"><i class="fas fa-check"></i></div>
+                        </div>
+                        <div class="role-card" data-role="consumer" id="role-consumer">
+                            <div class="role-icon-wrapper">
+                                <span class="role-emoji">🛒</span>
+                            </div>
+                            <span class="role-name" data-en="Consumer" data-hi="उपभोक्ता">Consumer</span>
+                            <div class="role-check"><i class="fas fa-check"></i></div>
+                        </div>
+                        <div class="role-card" data-role="delivery" id="role-delivery">
+                            <div class="role-icon-wrapper">
+                                <span class="role-emoji">🚚</span>
+                            </div>
+                            <span class="role-name" data-en="Delivery Partner" data-hi="डिलीवरी पार्टनर">Delivery Partner</span>
+                            <div class="role-check"><i class="fas fa-check"></i></div>
+                        </div>
+                        <div class="role-card" data-role="officer" id="role-officer">
+                            <div class="role-icon-wrapper">
+                                <span class="role-emoji">🏢</span>
+                            </div>
+                            <span class="role-name" data-en="Zonal Officer" data-hi="क्षेत्रीय अधिकारी">Zonal Officer</span>
+                            <div class="role-check"><i class="fas fa-check"></i></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Login Form -->
+                <form class="login-form" id="loginForm">
+                    <!-- Primary Input -->
+                    <div class="input-group" id="primaryInputGroup">
+                        <div class="input-wrapper">
+                            <i class="fas fa-mobile-alt input-icon" id="primaryIcon"></i>
+                            <input type="tel" 
+                                   class="form-input" 
+                                   id="primaryInput" 
+                                   placeholder="Enter Mobile Number" 
+                                   required
+                                   autocomplete="tel">
+                            <label class="input-label" id="primaryLabel">Mobile Number</label>
+                        </div>
+                    </div>
+
+                    <!-- Secondary Input (Password/OTP) -->
+                    <div class="input-group" id="secondaryInputGroup">
+                        <div class="input-wrapper">
+                            <i class="fas fa-lock input-icon" id="secondaryIcon"></i>
+                            <input type="password" 
+                                   class="form-input" 
+                                   id="secondaryInput" 
+                                   placeholder="Enter Password" 
+                                   required>
+                            <label class="input-label" id="secondaryLabel">Password</label>
+                            <button type="button" class="toggle-password" id="togglePassword">
+                                <i class="fas fa-eye" id="eyeIcon"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Remember me / Forgot -->
+                    <div class="form-options">
+                        <label class="remember-me" id="rememberLabel">
+                            <input type="checkbox" id="rememberCheck">
+                            <span class="checkmark"></span>
+                            <span data-en="Remember me" data-hi="मुझे याद रखें">Remember me</span>
+                        </label>
+                        <a href="#" class="forgot-link" id="forgotLink" data-en="Forgot Password?" data-hi="पासवर्ड भूल गए?">Forgot Password?</a>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" class="submit-btn" id="submitBtn">
+                        <span class="btn-text" id="btnText" data-en="Continue" data-hi="जारी रखें">Continue</span>
+                        <span class="btn-loader" id="btnLoader">
+                            <i class="fas fa-circle-notch fa-spin"></i>
+                        </span>
+                        <i class="fas fa-arrow-right btn-arrow"></i>
+                    </button>
+                </form>
+
+                <!-- Divider -->
+                <div class="divider">
+                    <span class="divider-text" data-en="or continue with" data-hi="या इसके साथ जारी रखें">or continue with</span>
+                </div>
+
+                <!-- Social Login -->
+                <div class="social-login">
+                    <button type="button" class="social-btn google-btn" id="googleBtn">
+                        <svg width="20" height="20" viewBox="0 0 24 24">
+                            <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 01-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z" fill="#4285F4"/>
+                            <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+                            <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/>
+                            <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+                        </svg>
+                        <span data-en="Continue with Google" data-hi="Google से जारी रखें">Continue with Google</span>
+                    </button>
+
+                </div>
+
+                <!-- Create Account -->
+                <div class="create-account">
+                    <span data-en="Don't have an account?" data-hi="खाता नहीं है?">Don't have an account?</span>
+                    <a href="#" id="createAccountLink" data-en="Create Account" data-hi="खाता बनाएं">Create Account</a>
+                </div>
+
+                <!-- Trust Section -->
+                <div class="trust-section">
+                    <div class="trust-item">
+                        <i class="fas fa-shield-halved"></i>
+                        <span data-en="Secure Login" data-hi="सुरक्षित लॉगिन">Secure Login</span>
+                    </div>
+                    <div class="trust-item">
+                        <i class="fas fa-user-check"></i>
+                        <span data-en="Verified Users" data-hi="सत्यापित उपयोगकर्ता">Verified Users</span>
+                    </div>
+                    <div class="trust-item">
+                        <i class="fas fa-leaf"></i>
+                        <span data-en="Smart Agriculture" data-hi="स्मार्ट कृषि">Smart Agriculture</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <div class="footer">
+                <p>&copy; 2026 MKisan. <span data-en="All rights reserved." data-hi="सर्वाधिकार सुरक्षित।">All rights reserved.</span></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage">OTP sent successfully!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
